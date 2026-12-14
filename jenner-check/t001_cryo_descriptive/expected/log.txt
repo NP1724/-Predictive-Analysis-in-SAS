@@ -1,0 +1,45 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data Cryotheraphy;
+5          input sex age time number_of_warts type area result_of_treatment;
+6
+7          datalines;
+99         ;
+100        run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.CRYOTHERAPHY has 90 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+101
+102        /* Gives the mean, std dev, and variance*/
+103        proc means data=Cryotheraphy n mean var std;
+104        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+105
+106        /* This step provides details of mean std dev and min* max values of mean*/
+107        proc means data=Cryotheraphy;
+108        var sex age time number_of_warts type area result_of_treatment;
+109        run;
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+110        proc corr data= Cryotheraphy;
+111        var sex age time number_of_warts type area result_of_treatment;
+112        run;
+NOTE: PROCEDURE CORR used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

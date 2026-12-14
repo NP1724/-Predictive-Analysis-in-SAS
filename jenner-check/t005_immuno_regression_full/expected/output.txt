@@ -1,0 +1,36 @@
+                                                   The Jenner System               18:47 Monday, December 14, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                        Dependent Variable: result_of_treatment                                         
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   7   2.34914   0.33559      2.18    0.0446
+                           Error                  82  12.63975   0.15414                    
+                           Corrected Total        89  14.98889                              
+
+                               Root MSE             0.39261    R-Square            0.1567
+                               Dependent Mean       0.78889    Adj R-Sq            0.0847
+                               Coeff Var           49.76757
+
+                                                  Parameter Estimates                           
+
+                                                       Parameter    Standard                    
+                       Variable                   DF    Estimate       Error   t Value  Pr > |t|
+                       -------------------  --------  ----------  ----------  --------  --------
+                       Intercept                   1     1.26686     0.20075      6.31    <.0001
+                       sex                         1     0.02300     0.08497      0.27    0.7873
+                       age                         1    -0.00407     0.00348     -1.17    0.2454
+                       time                        1    -0.04640     0.01440     -3.22    0.0018
+                       number_of_warts             1    -0.00237     0.01016     -0.23    0.8163
+                       type                        1     0.00662     0.05438      0.12    0.9034
+                       area                        1  0.00009717  0.00031220      0.31    0.7564
+                       induration_diameter         1    -0.00243     0.00252     -0.96    0.3379
+

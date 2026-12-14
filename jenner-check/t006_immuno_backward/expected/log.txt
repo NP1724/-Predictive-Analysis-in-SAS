@@ -1,0 +1,28 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4
+5          data Immunotheraphy;
+6          input sex age time number_of_warts type area induration_diameter result_of_treatment;
+7
+8          datalines;
+100        ;
+101        run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.IMMUNOTHERAPHY has 90 observations and 8 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+102
+103        proc reg data = Immunotheraphy;
+104        model  result_of_treatment =  sex age time number_of_warts type area induration_diameter  /selection = backward SLstay = .10;
+105        run;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
