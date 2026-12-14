@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_immuno_regression_full",
+  "source_file": "Immunotherapy_code.sas",
+  "source_blob_sha": "ac7fb716557900f6bd1610278d5ba9cad083bfc5",
+  "source_commit": "ae8e110c074ca6eeef0db806f071acd35711e12c",
+  "notes": "full PROC REG including induration_diameter; data step copied verbatim from Immunotherapy_code.sas; no edits to the analysis code"
+}

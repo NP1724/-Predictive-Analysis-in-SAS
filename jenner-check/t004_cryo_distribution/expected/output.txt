@@ -1,0 +1,34 @@
+                                                   The Jenner System               18:47 Monday, December 14, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  sex
+
+                                                   The Jenner System               18:47 Monday, December 14, 2026     2
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  age
+
+                                                   The Jenner System               18:47 Monday, December 14, 2026     3
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  time
+
+                                                   The Jenner System               18:47 Monday, December 14, 2026     4
+
+                                                The UNIVARIATE Procedure
+                                               Variable:  number_of_warts
+
+                                                   The Jenner System               18:47 Monday, December 14, 2026     5
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  type
+
+                                                   The Jenner System               18:47 Monday, December 14, 2026     6
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  area
+
+                                                   The Jenner System               18:47 Monday, December 14, 2026     7
+
+                                                The UNIVARIATE Procedure
+                                             Variable:  result_of_treatment

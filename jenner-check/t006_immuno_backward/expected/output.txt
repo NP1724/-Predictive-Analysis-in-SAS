@@ -1,0 +1,191 @@
+                                                   The Jenner System               18:47 Monday, December 14, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                        Dependent Variable: result_of_treatment                                         
+
+                                         Number of Observations Read        90
+                                         Number of Observations Used        90
+
+                                              Backward Elimination: Step 0
+                               All Variables Entered: R-Square = 0.1567 and C(p) = 8.0000
+
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   7   2.34914   0.33559      2.18    0.0446
+                           Error                  82  12.63975   0.15414                    
+                           Corrected Total        89  14.98889                              
+
+                Variable             Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                -------------------  ------------------  --------------  ----------  --------  --------
+                Intercept                       1.26686         0.20075     6.13891     39.83    <.0001
+                sex                             0.02300         0.08497     0.01129      0.07    0.7873
+                age                            -0.00407         0.00348     0.21096      1.37    0.2454
+                time                           -0.04640         0.01440     1.60066     10.38    0.0018
+                number_of_warts                -0.00237         0.01016     0.00837      0.05    0.8163
+                type                            0.00662         0.05438     0.00228      0.01    0.9034
+                area                         0.00009717      0.00031220     0.01493      0.10    0.7564
+                induration_diameter            -0.00243         0.00252     0.14323      0.93    0.3379
+
+                                       Bounds on condition number: 1.1605, 53.17
+
+
+                                              Backward Elimination: Step 1
+                               Variable type Removed: R-Square = 0.1566 and C(p) = 6.0148
+
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   6   2.34686   0.39114      2.57    0.0248
+                           Error                  83  12.64203   0.15231                    
+                           Corrected Total        89  14.98889                              
+
+                Variable             Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                -------------------  ------------------  --------------  ----------  --------  --------
+                Intercept                       1.28052         0.16549     9.11979     59.88    <.0001
+                sex                             0.02153         0.08361     0.01010      0.07    0.7974
+                age                            -0.00407         0.00345     0.21135      1.39    0.2422
+                time                           -0.04683         0.01387     1.73585     11.40    0.0011
+                number_of_warts                -0.00217         0.00997     0.00719      0.05    0.8285
+                area                         0.00009429      0.00030944     0.01414      0.09    0.7613
+                induration_diameter            -0.00238         0.00247     0.14118      0.93    0.3385
+
+                                       Bounds on condition number: 1.0795, 37.679
+
+
+                                              Backward Elimination: Step 2
+                         Variable number_of_warts Removed: R-Square = 0.1561 and C(p) = 4.0615
+
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   5   2.33967   0.46793      3.11    0.0127
+                           Error                  84  12.64922   0.15059                    
+                           Corrected Total        89  14.98889                              
+
+                Variable             Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                -------------------  ------------------  --------------  ----------  --------  --------
+                Intercept                       1.26897         0.15584     9.98478     66.31    <.0001
+                sex                             0.01991         0.08280     0.00870      0.06    0.8106
+                age                            -0.00405         0.00343     0.20970      1.39    0.2413
+                time                           -0.04703         0.01376     1.75812     11.68    0.0010
+                area                         0.00010135      0.00030598     0.01652      0.11    0.7413
+                induration_diameter            -0.00242         0.00245     0.14769      0.98    0.3249
+
+                                       Bounds on condition number: 1.0748, 26.087
+
+
+                                              Backward Elimination: Step 3
+                               Variable sex Removed: R-Square = 0.1555 and C(p) = 2.1180
+
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   4   2.33096   0.58274      3.91    0.0058
+                           Error                  85  12.65793   0.14892                    
+                           Corrected Total        89  14.98889                              
+
+                Variable             Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                -------------------  ------------------  --------------  ----------  --------  --------
+                Intercept                       1.27994         0.14819    11.10906     74.60    <.0001
+                age                            -0.00402         0.00341     0.20661      1.39    0.2421
+                time                           -0.04711         0.01368     1.76468     11.85    0.0009
+                area                         0.00009280      0.00030222     0.01404      0.09    0.7595
+                induration_diameter            -0.00241         0.00243     0.14601      0.98    0.3249
+
+                                       Bounds on condition number: 1.0743, 16.737
+
+
+                                              Backward Elimination: Step 4
+                               Variable area Removed: R-Square = 0.1546 and C(p) = 0.2090
+
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   3   2.31692   0.77231      5.24    0.0023
+                           Error                  86  12.67197   0.14735                    
+                           Corrected Total        89  14.98889                              
+
+                Variable             Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                -------------------  ------------------  --------------  ----------  --------  --------
+                Intercept                       1.28997         0.14378    11.86108     80.50    <.0001
+                age                            -0.00408         0.00339     0.21391      1.45    0.2316
+                time                           -0.04717         0.01361     1.76946     12.01    0.0008
+                induration_diameter            -0.00232         0.00241     0.13763      0.93    0.3365
+
+                                       Bounds on condition number: 1.0741, 9.4432
+
+
+                                              Backward Elimination: Step 5
+                       Variable induration_diameter Removed: R-Square = 0.1454 and C(p) = -0.8981
+
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   2   2.17929   1.08964      7.40    0.0011
+                           Error                  87  12.80960   0.14724                    
+                           Corrected Total        89  14.98889                              
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept             1.24191         0.13485    12.48756     84.81    <.0001
+                     age                  -0.00418         0.00339     0.22406      1.52    0.2207
+                     time                 -0.04472         0.01337     1.64775     11.19    0.0012
+
+                                       Bounds on condition number: 1.037, 4.1481
+
+
+                                              Backward Elimination: Step 6
+                               Variable age Removed: R-Square = 0.1304 and C(p) = -1.4445
+
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1   1.95523   1.95523     13.20    0.0005
+                           Error                  88  13.03366   0.14811                    
+                           Corrected Total        89  14.98889                              
+
+                     Variable   Parameter Estimate  Standard Error  Type II SS   F Value    Pr > F
+                     ---------  ------------------  --------------  ----------  --------  --------
+                     Intercept             1.13481         0.10349    17.80918    120.24    <.0001
+                     time                 -0.04784         0.01317     1.95523     13.20    0.0005
+
+                                            Bounds on condition number: 1, 1
+
+
+                          All variables left in the model are significant at the 0.1000 level.
+
+
+                                            Summary of Backward Elimination                                       
+
+         Step  Variable Removed     Number Vars In  Partial R-Square  Model R-Square      C(p)   F Value    Pr > F
+     --------  -------------------  --------------  ----------------  --------------  --------  --------  --------
+            1  type                              6            0.0002          0.1566    6.0148      0.01    0.9034
+            2  number_of_warts                   5            0.0005          0.1561    4.0615      0.05    0.8285
+            3  sex                               4            0.0006          0.1555    2.1180      0.06    0.8106
+            4  area                              3            0.0009          0.1546    0.2090      0.09    0.7595
+            5  induration_diameter               2            0.0092          0.1454   -0.8981      0.93    0.3365
+            6  age                               1            0.0149          0.1304   -1.4445      1.52    0.2207
+

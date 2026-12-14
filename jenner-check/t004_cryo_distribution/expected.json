@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-14T18:47:28.229298Z",
+  "_captured_run_id": "r_3920cf1fb90047daabd00541755e0b0f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: PROCEDURE SGPLOT used (Total process time):",
+    "NOTE: PROCEDURE UNIVARIATE used (Total process time):",
+    "NOTE: The data set WORK.CRYOTHERAPHY has 90 observations and 7 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

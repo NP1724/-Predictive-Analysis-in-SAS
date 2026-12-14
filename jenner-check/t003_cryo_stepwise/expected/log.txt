@@ -1,0 +1,27 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data Cryotheraphy;
+5          input sex age time number_of_warts type area result_of_treatment;
+6
+7          datalines;
+99         ;
+100        run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.CRYOTHERAPHY has 90 observations and 7 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+101
+102        proc reg data = Cryotheraphy;
+103        model  result_of_treatment =  sex age time number_of_warts type area /selection = stepwise SLentry = .10 SLstay = .10;
+104        run;
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
